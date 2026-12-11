@@ -85,7 +85,7 @@ export function getBackgroundModel(): ModelRef {
 // Pricing per 1M tokens (input / output) — approximate, USD
 const MODEL_PRICING: Record<string, { input: number; output: number }> = {
   "claude-sonnet-4-6": { input: 3, output: 15 },
-  "claude-sonnet-5-5": { input: 3, output: 15 },
+  "claude-sonnet-5-5": { input: 2, output: 10 },
   "claude-haiku-4-5": { input: 0.8, output: 4 },
   "claude-haiku-4-5-20251001": { input: 0.8, output: 4 },
   "claude-opus-4-7": { input: 15, output: 75 },
